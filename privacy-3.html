@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f0e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<title>팔도야행 · 밤의 주인 — 개인정보처리방침 및 이용약관</title>
+<meta name="description" content="팔도야행 · 밤의 주인 개인정보처리방침 및 이용약관 (한국어 · English). 이 게임은 개인정보를 수집하지 않으며, 기록은 기기에만 저장됩니다.">
+<style>
+:root {
+  color-scheme: light;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Liberation Sans", "Noto Sans", "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", "Hiragino Sans", "Microsoft YaHei", sans-serif;
+  --bg: #f5f0e6;
+  --surface: #fffdf8;
+  --surface-2: #f3ecdd;
+  --ink: #1c2233;
+  --ink-2: #444d63;
+  --ink-3: #646d82;
+  --line: #e2d8c4;
+  --accent: #2f3e7d;
+  --accent-2: #8a5e16;
+  --on-accent: #ffffff;
+  --accent-soft: #e8ebf7;
+  --gold-soft: #f4e8cd;
+  --head-bg: rgba(245, 240, 230, 0.88);
+  --hero-a: #fffdf8;
+  --hero-b: #f5eddb;
+  --glow-a: rgba(138, 94, 22, 0.12);
+  --glow-b: rgba(47, 62, 125, 0.08);
+  --moon-a: #fffbe8;
+  --moon-b: #f2d891;
+  --moon-c: #c8983b;
+  --moon-glow: rgba(226, 184, 100, 0.42);
+  --moon-halo: rgba(226, 184, 100, 0.24);
+  --shadow: 0 1px 2px rgba(28, 34, 51, 0.04), 0 12px 32px rgba(28, 34, 51, 0.07);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0b1020;
+    --surface: #131a30;
+    --surface-2: #1a2340;
+    --ink: #ede8db;
+    --ink-2: #c0c8dc;
+    --ink-3: #929cb7;
+    --line: #273356;
+    --accent: #b6c4ff;
+    --accent-2: #e6c47a;
+    --on-accent: #10172c;
+    --accent-soft: #1c294d;
+    --gold-soft: #2b2618;
+    --head-bg: rgba(11, 16, 32, 0.84);
+    --hero-a: #182446;
+    --hero-b: #0f1730;
+    --glow-a: rgba(230, 196, 122, 0.12);
+    --glow-b: rgba(120, 140, 235, 0.14);
+    --moon-a: #fffbe8;
+    --moon-b: #f2d891;
+    --moon-c: #c8983b;
+    --moon-glow: rgba(242, 216, 145, 0.5);
+    --moon-halo: rgba(242, 216, 145, 0.18);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.35);
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 86px;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.74;
+  color: var(--ink);
+  background:
+    radial-gradient(1100px 520px at 88% -160px, var(--glow-a), transparent 70%),
+    radial-gradient(900px 500px at -12% 6%, var(--glow-b), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 2px; border-radius: 6px; }
+.skip {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  background: var(--accent); color: var(--on-accent);
+  padding: 10px 14px; border-radius: 10px; text-decoration: none; font-weight: 700;
+}
+.skip:focus { top: 10px; }
+.wrap { width: 100%; max-width: 860px; margin: 0 auto; padding: 0 20px; }
+.only-en { display: none; }
+body.lang-en .only-ko { display: none; }
+body.lang-en .only-en { display: inline; }
+
+/* header */
+.site-head {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--head-bg);
+  -webkit-backdrop-filter: saturate(150%) blur(14px);
+  backdrop-filter: saturate(150%) blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.head-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 62px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-width: 0; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 0.98rem; letter-spacing: -0.01em; white-space: nowrap; }
+.brand-dot {
+  flex: none; width: 20px; height: 20px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, var(--moon-a) 0%, var(--moon-b) 48%, var(--moon-c) 100%);
+  box-shadow: 0 0 0 4px var(--gold-soft), 0 0 14px var(--moon-glow);
+}
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 2px; flex: none;
+  padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2);
+}
+.lang-btn {
+  appearance: none; -webkit-appearance: none; border: 0; margin: 0;
+  font: inherit; font-size: 0.88rem; font-weight: 700; line-height: 1;
+  color: var(--ink-2); background: transparent;
+  padding: 0 14px; min-height: 36px; border-radius: 999px; cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.lang-btn:hover { color: var(--ink); }
+.lang-btn.is-active { background: var(--accent); color: var(--on-accent); }
+
+/* hero */
+.hero {
+  position: relative; overflow: hidden;
+  margin: 26px 0 18px; padding: 32px 30px 28px;
+  border: 1px solid var(--line); border-radius: 24px;
+  background: linear-gradient(155deg, var(--hero-a), var(--hero-b));
+  box-shadow: var(--shadow);
+}
+.hero::after {
+  content: ""; position: absolute; right: -46px; top: -58px; width: 200px; height: 200px; border-radius: 50%;
+  background: radial-gradient(circle, var(--moon-halo) 0%, transparent 68%); pointer-events: none;
+}
+@media (prefers-color-scheme: dark) {
+  .hero::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.75;
+    background-image:
+      radial-gradient(1.4px 1.4px at 18% 22%, rgba(255, 255, 255, 0.75), transparent 60%),
+      radial-gradient(1.2px 1.2px at 42% 12%, rgba(255, 255, 255, 0.55), transparent 60%),
+      radial-gradient(1.6px 1.6px at 66% 30%, rgba(255, 255, 255, 0.65), transparent 60%),
+      radial-gradient(1.2px 1.2px at 84% 14%, rgba(255, 255, 255, 0.5), transparent 60%),
+      radial-gradient(1.3px 1.3px at 76% 72%, rgba(255, 255, 255, 0.45), transparent 60%),
+      radial-gradient(1.1px 1.1px at 30% 82%, rgba(255, 255, 255, 0.4), transparent 60%);
+  }
+}
+.hero-top { display: flex; align-items: center; gap: 12px; }
+.moon {
+  flex: none; width: 38px; height: 38px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, var(--moon-a) 0%, var(--moon-b) 46%, var(--moon-c) 100%);
+  box-shadow: 0 0 0 5px var(--gold-soft), 0 0 26px var(--moon-glow);
+}
+.eyebrow {
+  margin: 0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em;
+  color: var(--accent-2); text-transform: uppercase;
+}
+.hero h1 {
+  position: relative; z-index: 1;
+  margin: 18px 0 2px; font-size: clamp(1.7rem, 5.4vw, 2.35rem); line-height: 1.28; letter-spacing: -0.02em; font-weight: 800;
+}
+.hero-latin { margin: 0; color: var(--ink-3); font-size: 0.95rem; letter-spacing: 0.01em; }
+.hero-lead { margin: 14px 0 0; max-width: 40em; color: var(--ink-2); font-size: 1.02rem; }
+.chips { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; position: relative; z-index: 1; }
+.chip {
+  display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--surface); font-size: 0.88rem; line-height: 1.35;
+}
+.chip-k { color: var(--ink-3); font-weight: 600; }
+.chip strong { font-weight: 700; color: var(--ink); }
+
+/* cards */
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+  padding: 26px 28px 24px; margin: 16px 0; box-shadow: var(--shadow);
+}
+.card-title { margin: 0 0 14px; font-size: 1.14rem; letter-spacing: -0.01em; line-height: 1.4; }
+.key-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.key-list li { position: relative; padding-left: 22px; }
+.key-list li::before {
+  content: ""; position: absolute; left: 2px; top: 0.62em; width: 9px; height: 9px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, var(--moon-a) 0%, var(--moon-b) 50%, var(--moon-c) 100%);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+.key-list strong { display: block; color: var(--ink); font-size: 1rem; line-height: 1.5; }
+.key-list span { display: block; color: var(--ink-2); font-size: 0.95rem; line-height: 1.68; }
+
+/* toc */
+.toc-title { margin: 0 0 12px; font-size: 0.92rem; letter-spacing: 0.03em; color: var(--ink-3); font-weight: 700; }
+.toc-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.toc-list a {
+  display: block; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--surface-2); color: var(--ink-2); text-decoration: none; font-size: 0.9rem; font-weight: 600; line-height: 1.45;
+}
+.toc-list a:hover { border-color: var(--accent); color: var(--accent); }
+.toc-list .toc-sep { grid-column: 1 / -1; height: 2px; margin: 4px 0 2px; background: var(--line); border-radius: 2px; }
+
+/* sections */
+.sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.sec-head h2 { margin: 0; font-size: 1.42rem; line-height: 1.35; letter-spacing: -0.015em; }
+.sec-tag {
+  display: inline-block; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--surface-2); color: var(--ink-3); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+}
+.sec-lead { margin: 8px 0 0; color: var(--ink-2); font-size: 0.97rem; }
+.clauses { list-style: none; margin: 20px 0 0; padding: 0; counter-reset: clause; display: grid; gap: 22px; }
+.clause { position: relative; padding-left: 46px; }
+.clause::before {
+  counter-increment: clause; content: counter(clause);
+  position: absolute; left: 0; top: 1px; width: 30px; height: 30px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--accent-soft); color: var(--accent); font-size: 0.84rem; font-weight: 800; line-height: 1;
+}
+.clause h3 { margin: 3px 0 6px; font-size: 1.06rem; line-height: 1.45; letter-spacing: -0.01em; }
+.clause p { margin: 0 0 8px; color: var(--ink-2); }
+.clause p:last-child { margin-bottom: 0; }
+.clause strong { color: var(--ink); }
+.sub { margin: 6px 0 0; padding-left: 1.15em; display: grid; gap: 9px; color: var(--ink-2); }
+.sub li { padding-left: 2px; }
+.sub li::marker { color: var(--accent-2); }
+.sub strong { font-weight: 700; }
+.callout {
+  margin: 10px 0 0; padding: 12px 14px; border-radius: 12px;
+  background: var(--gold-soft); border-left: 3px solid var(--accent-2); color: var(--ink); font-size: 0.96rem;
+}
+.note { margin: 16px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); color: var(--ink-2); font-size: 0.9rem; }
+.backtop { display: inline-block; margin-top: 16px; font-size: 0.88rem; font-weight: 700; color: var(--accent); text-decoration: none; }
+.backtop:hover { text-decoration: underline; }
+
+/* footer */
+.site-foot { margin: 26px 0 0; padding: 22px 0 40px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 0.86rem; line-height: 1.7; }
+.site-foot p { margin: 0 0 4px; }
+.site-foot strong { color: var(--ink-2); }
+
+#lang-en { display: none; }
+body.lang-en #lang-ko { display: none; }
+body.lang-en #lang-en { display: block; }
+
+@media (max-width: 600px) {
+  body { font-size: 15.5px; }
+  .wrap { padding: 0 16px; }
+  .hero { margin: 18px 0 14px; padding: 24px 20px 22px; border-radius: 20px; }
+  .card { padding: 20px 18px 18px; border-radius: 16px; }
+  .clause { padding-left: 40px; }
+  .clause::before { width: 27px; height: 27px; font-size: 0.8rem; }
+  .sec-head h2 { font-size: 1.28rem; }
+  .chip { font-size: 0.84rem; }
+  .toc-list { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); }
+}
+@media print {
+  .site-head, .skip, .toc, .backtop { display: none !important; }
+  body { background: #ffffff; color: #000000; font-size: 11pt; }
+  .card, .hero { box-shadow: none; border: 1px solid #bbbbbb; }
+  .clause, .key-list li { break-inside: avoid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .lang-btn { transition: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기<span class="only-en" lang="en"> / Skip to content</span></a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#main" aria-label="팔도야행 · 밤의 주인">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name only-ko">팔도야행</span>
+      <span class="brand-name only-en" lang="en">Paldo Yahaeng</span>
+    </a>
+    <div class="lang-switch" role="group" aria-label="언어 선택 / Language">
+      <button type="button" id="btn-ko" class="lang-btn is-active" aria-pressed="true" lang="ko">한국어</button>
+      <button type="button" id="btn-en" class="lang-btn" aria-pressed="false" lang="en">English</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+<!-- ============================ 한국어 ============================ -->
+<article id="lang-ko" lang="ko" aria-labelledby="ko-title">
+
+  <header class="hero">
+    <div class="hero-top">
+      <span class="moon" aria-hidden="true"></span>
+      <p class="eyebrow">개인정보처리방침 · 이용약관</p>
+    </div>
+    <h1 id="ko-title">팔도야행 · 밤의 주인</h1>
+    <p class="hero-latin">Paldo Yahaeng · Lord of the Night</p>
+    <p class="hero-lead">개인정보를 수집하지 않는 오프라인 게임입니다. 이 페이지에서 「팔도야행 · 밤의 주인」의 개인정보처리방침과 이용약관을 안내합니다.</p>
+    <ul class="chips">
+      <li class="chip"><span class="chip-k">시행일</span><strong>2026-12-28</strong></li>
+      <li class="chip"><span class="chip-k">문의</span><a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a></li>
+    </ul>
+  </header>
+
+  <section class="card" aria-labelledby="ko-sum-h">
+    <h2 class="card-title" id="ko-sum-h">한눈에 보기</h2>
+    <ul class="key-list">
+      <li><strong>수집·공유 없음</strong><span>회원 가입, 로그인, 광고, 이용 분석(통계)이 없습니다. 이름, 이메일, 전화번호, 주소, 연락처, 위치, 기기 식별자 등 어떤 개인정보도 수집·저장·전송하지 않습니다.</span></li>
+      <li><strong>기기에만 저장</strong><span>게임 기록(진행도, 점수, 해금한 콘텐츠, 설정)은 이용 중인 기기의 로컬 저장소에만 저장되며 외부 서버로 전송되지 않습니다.</span></li>
+      <li><strong>1~2단계 무료 · 본편 1회 구매</strong><span>1~2단계는 무료로 즐길 수 있습니다. 3~9단계 본편은 Google Play에서 파는 일회성 인앱 상품(비소모품) 1종을 한 번 구매하면 영구히 열립니다. 구독이 아니며 자동 갱신이 없습니다.</span></li>
+      <li><strong>기록 삭제와 구매 권한은 별개</strong><span>「기록 모두 지우기」는 게임 기록과 설정만 지웁니다. 구매한 본편 이용 권한은 Google 계정에 남아 있어, 같은 계정으로 설정의 「구매 복원」을 누르면 다시 열립니다. 게임 진행 기록은 복원되지 않습니다.</span></li>
+      <li><strong>결제는 Google Play가 처리</strong><span>제공자는 카드번호 등 결제 수단 정보를 받거나 보관하지 않습니다. 게임은 본편 구매, 구매 복원, 구매 상태 확인을 할 때에만 기기 안에서 Google Play 서비스와 통신합니다.</span></li>
+    </ul>
+  </section>
+
+  <nav class="card" aria-label="목차">
+    <h2 class="toc-title">목차</h2>
+    <ul class="toc-list">
+      <li><a href="#ko-1">1. 수집하는 정보</a></li>
+      <li><a href="#ko-2">2. 게임 기록의 저장</a></li>
+      <li><a href="#ko-3">3. 기록의 삭제</a></li>
+      <li><a href="#ko-4">4. 제3자 제공·위탁</a></li>
+      <li><a href="#ko-5">5. 네트워크 연결</a></li>
+      <li><a href="#ko-6">6. 기기 기능의 사용</a></li>
+      <li><a href="#ko-7">7. 아동의 개인정보</a></li>
+      <li><a href="#ko-8">8. 결제·환불·구매 복원</a></li>
+      <li><a href="#ko-9">9. 방침의 변경</a></li>
+      <li><a href="#ko-10">10. 문의</a></li>
+      <li class="toc-sep" aria-hidden="true"></li>
+      <li><a href="#ko-terms">이용약관</a></li>
+      <li><a href="#ko-fonts">폰트 라이선스</a></li>
+    </ul>
+  </nav>
+
+  <section class="card" id="ko-privacy" aria-labelledby="ko-privacy-h">
+    <div class="sec-head">
+      <h2 id="ko-privacy-h">개인정보처리방침</h2>
+      <span class="sec-tag">시행일 2026-12-28</span>
+    </div>
+    <p class="sec-lead">팔도야행 개발자(이하 “제공자”)는 「팔도야행 · 밤의 주인」(이하 “게임”)을 이용하는 분들의 정보를 어떻게 다루는지 아래와 같이 알려드립니다. 이 게임은 개인정보를 수집하지 않습니다.</p>
+
+    <ol class="clauses" role="list">
+      <li class="clause" id="ko-1">
+        <h3>수집하는 정보: 없음</h3>
+        <p>이 게임은 회원 가입, 로그인, 광고, 이용 분석(통계) 기능이 없습니다. 이름, 이메일 주소, 전화번호, 주소, 연락처, 위치, 기기 식별자 등 어떠한 개인정보도 수집·저장·전송하지 않습니다. 본편 구매 과정에서 Google Play가 처리하는 정보에 대해서는 8항에 적었습니다.</p>
+      </li>
+      <li class="clause" id="ko-2">
+        <h3>게임 기록의 저장</h3>
+        <p>게임 기록(진행도, 점수, 해금한 콘텐츠, 설정 등)은 이용 중인 기기(브라우저 또는 앱)의 로컬 저장소에만 저장됩니다. 이 기록은 외부 서버로 전송되지 않으며, 제공자는 이를 볼 수 없습니다.</p>
+      </li>
+      <li class="clause" id="ko-3">
+        <h3>기록의 삭제</h3>
+        <p>게임 설정에서 「기록 모두 지우기」를 누르면 기기에 저장된 게임 기록과 설정이 삭제됩니다. 앱을 삭제하거나 브라우저의 사이트 데이터를 지워도 기록이 삭제됩니다. 삭제한 기록은 되살릴 수 없습니다.</p>
+        <p class="callout">다만 「기록 모두 지우기」로는 <strong>본편 이용 권한은 지워지지 않습니다</strong>. 구매한 본편은 Google 계정에 남아 있으며, 같은 Google 계정으로 설정의 「구매 복원」을 누르면 다시 열 수 있습니다.</p>
+      </li>
+      <li class="clause" id="ko-4">
+        <h3>제3자 제공 및 처리 위탁: 없음</h3>
+        <p>제공자는 개인정보를 제3자에게 제공하거나 처리를 맡기지 않습니다. 외부 분석 도구, 광고 SDK, 소셜 로그인을 사용하지 않습니다. 다만 본편 결제는 Google Play가 직접 처리하며, 결제와 관련해 Google이 처리하는 정보에는 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google의 개인정보처리방침</a>이 적용됩니다. 제공자는 카드번호 등 결제 수단 정보를 받거나 보관하지 않습니다.</p>
+      </li>
+      <li class="clause" id="ko-5">
+        <h3>네트워크 연결</h3>
+        <p>이 게임은 평소 오프라인으로 동작하며 외부 서버에 연결하지 않습니다. 실행에 필요한 그래픽과 소리는 모두 게임 파일 안에 들어 있습니다. 다만 <strong>본편 구매, 구매 복원, 구매 상태 확인</strong>을 할 때에만 기기 안에서 Google Play 서비스와 통신합니다. 제공자는 별도의 서버를 운영하지 않으며, 게임 기록이나 구매 정보를 제공자에게 전송하지 않습니다.</p>
+      </li>
+      <li class="clause" id="ko-6">
+        <h3>기기 기능의 사용</h3>
+        <p>게임은 소리 재생, 진동(지원하는 기기), 화면 흔들림 효과를 사용합니다. 진동과 화면 흔들림은 설정에서 끌 수 있습니다. 이러한 기능은 어떤 정보도 수집하지 않습니다.</p>
+      </li>
+      <li class="clause" id="ko-7">
+        <h3>아동의 개인정보</h3>
+        <p>제공자는 아동을 포함한 어떤 이용자의 개인정보도 수집하지 않습니다. 미성년자의 결제는 Google Play의 가족·보호자 승인 기능 등 Google의 정책에 따릅니다.</p>
+      </li>
+      <li class="clause" id="ko-8">
+        <h3>결제 · 환불 · 구매 복원</h3>
+        <ul class="sub" role="list">
+          <li><strong>무료 구간과 본편</strong> — 이 게임은 무료로 내려받으며, <strong>1~2단계는 무료</strong>로 즐길 수 있습니다. <strong>3~9단계 본편</strong>은 Google Play에서 파는 <strong>일회성 인앱 상품(비소모품) 1종</strong>을 한 번 구매하면 영구히 열립니다. 구독이 아니며 자동 갱신이 없습니다.</li>
+          <li><strong>가격</strong> — Google Play 스토어에 표시되는 가격을 따릅니다. 국가·지역·세금에 따라 달라질 수 있으며, 실제 결제 금액은 Google Play 결제 화면에 표시됩니다.</li>
+          <li><strong>결제 처리</strong> — 결제는 Google Play 계정에 등록된 결제 수단으로 Google Play가 처리합니다. 제공자는 카드번호 등 결제 수단 정보를 받거나 보관하지 않습니다. 게임은 기기 안에서 Google Play로부터 구매 여부만 확인해 잠금을 해제합니다.</li>
+          <li><strong>환불</strong> — 환불은 Google Play 환불 정책과 대한민국 관련 법령(전자상거래 등에서의 소비자보호에 관한 법률 등 소비자의 권리를 정하는 법령)에 따릅니다. Google Play의 주문 내역 또는 Google Play 고객센터를 통해 요청할 수 있으며, <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a>으로 문의해도 안내받을 수 있습니다. Google이 결제를 환불하거나 취소하면 해당 계정의 본편 이용 권한도 해제됩니다.</li>
+          <li><strong>구매 복원</strong> — 앱을 삭제했거나 기기를 바꾸어 게임 기록이 사라진 경우에도, <strong>같은 Google 계정</strong>으로 앱을 설치한 뒤 설정의 「구매 복원」을 누르면 본편을 다시 열 수 있습니다. 게임 진행 기록은 복원되지 않습니다.</li>
+          <li><strong>가격 변경</strong> — 제공자는 상품 가격을 변경할 수 있으며, 변경된 가격은 변경 이후의 구매에 적용됩니다. 이미 구매한 분의 본편 이용 권한은 그대로 유지됩니다.</li>
+        </ul>
+      </li>
+      <li class="clause" id="ko-9">
+        <h3>방침의 변경</h3>
+        <p>이 방침이 바뀌면 이 페이지에 변경된 내용과 시행일을 게시합니다.</p>
+      </li>
+      <li class="clause" id="ko-10">
+        <h3>문의</h3>
+        <p>이 방침에 관한 문의는 <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a>으로 보내 주세요.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="card" id="ko-terms" aria-labelledby="ko-terms-h">
+    <div class="sec-head">
+      <h2 id="ko-terms-h">이용약관</h2>
+      <span class="sec-tag">핵심 조항 요약</span>
+    </div>
+    <p class="sec-lead">아래는 「팔도야행 · 밤의 주인」 이용약관의 조항입니다. 앱 설정의 「개인정보·이용 안내」에는 같은 내용의 요약본이 들어 있으며, 정식 문서는 이 페이지입니다.</p>
+
+    <ol class="clauses" role="list">
+      <li class="clause" id="ko-t1">
+        <h3>적용</h3>
+        <p>이 약관은 제공자가 제공하는 「팔도야행 · 밤의 주인」(이하 “게임”)의 이용에 적용됩니다.</p>
+      </li>
+      <li class="clause" id="ko-t2">
+        <h3>자유로운 이용과 유료 콘텐츠</h3>
+        <p>누구든지 게임을 내려받아 1~2단계를 무료로 즐길 수 있습니다. 3~9단계 본편은 Google Play에서 인앱 상품을 한 번 구매하면 영구히 이용할 수 있습니다. 이 상품은 구독이 아니며 자동으로 갱신되지 않습니다.</p>
+      </li>
+      <li class="clause" id="ko-t3">
+        <h3>하지 말아야 할 것</h3>
+        <p>게임에 포함된 그림, 소리, 글을 떼어 내어 따로 배포하거나 판매할 수 없습니다. 게임 파일을 복제·변형·재배포하거나 판매·대여할 수 없습니다. 구매한 본편 이용 권한을 우회하거나 변조하여 유료 콘텐츠를 무단으로 이용할 수 없습니다.</p>
+      </li>
+      <li class="clause" id="ko-t4">
+        <h3>게임 기록과 구매 권한</h3>
+        <p>게임 기록은 이용 중인 기기에 저장됩니다. 기기를 바꾸거나 앱을 삭제하거나 브라우저 데이터를 지우면 기록이 사라질 수 있으며, 제공자는 사라진 기록의 복구를 보장하지 않습니다. 구매한 본편 이용 권한은 Google 계정에 귀속되어, 같은 Google 계정으로 「구매 복원」을 이용하면 다시 열 수 있습니다.</p>
+      </li>
+      <li class="clause" id="ko-t5">
+        <h3>제공 방식</h3>
+        <p>게임은 이를 받은 스토어 또는 판매 페이지의 정책에 따라 제공됩니다. 제공자는 게임에 오류가 있다는 사실을 알게 되면 가능한 한 빨리 고치도록 노력합니다.</p>
+      </li>
+      <li class="clause" id="ko-t6">
+        <h3>지식재산권</h3>
+        <p>게임의 그림, 소리, 글에 대한 권리는 제공자에게 있습니다. 게임에 포함된 폰트는 SIL Open Font License 1.1에 따라 사용했습니다.</p>
+      </li>
+      <li class="clause" id="ko-t7">
+        <h3>AI 가상 인물 고지</h3>
+        <p>게임에 등장하는 가수는 모두 AI로 만든 가상 인물이며, 실제 인물과 관계가 없습니다. 앨범 컷 등 일부 이미지도 AI 이미지 생성 도구로 제작되었습니다.</p>
+      </li>
+      <li class="clause" id="ko-t8">
+        <h3>결제 및 환불</h3>
+        <ul class="sub" role="list">
+          <li>본편의 가격은 Google Play 스토어에 표시되는 가격을 따르며, 결제는 Google Play가 처리합니다.</li>
+          <li>환불은 Google Play 환불 정책과 대한민국 관련 법령에 따릅니다. Google Play의 주문 내역, Google Play 고객센터 또는 <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a>으로 요청할 수 있습니다.</li>
+          <li>결제가 환불 또는 취소되면 해당 계정의 본편 이용 권한이 해제됩니다. 게임 기록은 환불과 함께 자동으로 삭제되지 않습니다.</li>
+        </ul>
+      </li>
+      <li class="clause" id="ko-t9">
+        <h3>부정 이용과 이용 제한</h3>
+        <p>제공자는 결제 우회·변조, 환불의 부정한 반복 이용 등 이 약관을 어기는 이용에 대해 관련 법령과 스토어 정책의 범위 안에서 이용을 제한하거나 환불을 요청할 수 있습니다.</p>
+      </li>
+      <li class="clause" id="ko-t10">
+        <h3>문의</h3>
+        <p>이 약관에 관한 문의는 <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a>으로 보내 주세요.</p>
+      </li>
+      <li class="clause" id="ko-t11">
+        <h3>준거법</h3>
+        <p>이 약관은 대한민국 법에 따라 해석됩니다.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="card" id="ko-fonts" aria-labelledby="ko-fonts-h">
+    <div class="sec-head">
+      <h2 id="ko-fonts-h">폰트 라이선스</h2>
+      <span class="sec-tag">오픈소스 고지</span>
+    </div>
+    <p class="sec-lead">이 게임에는 SIL Open Font License 1.1에 따라 사용한 폰트 <strong>Do Hyeon</strong>, <strong>East Sea Dokdo</strong>가 포함되어 있습니다. (Copyright 2018 The Do Hyeon Project Authors, YoonDesign Inc.) 라이선스 전문은 게임 설정 → Fonts에서 확인할 수 있습니다.</p>
+    <p class="note">시행일 2026-12-28 · 문의 <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a></p>
+    <a class="backtop" href="#main">↑ 맨 위로</a>
+  </section>
+
+</article>
+
+<!-- ============================ English ============================ -->
+<article id="lang-en" lang="en" aria-labelledby="en-title">
+
+  <header class="hero">
+    <div class="hero-top">
+      <span class="moon" aria-hidden="true"></span>
+      <p class="eyebrow">Privacy Policy · Terms of Use</p>
+    </div>
+    <h1 id="en-title">Paldo Yahaeng&nbsp;· Lord of the Night</h1>
+    <p class="hero-latin">팔도야행 · 밤의 주인</p>
+    <p class="hero-lead">An offline game that collects no personal information. This page sets out the Privacy Policy and Terms of Use for Paldo Yahaeng&nbsp;· Lord of the Night.</p>
+    <ul class="chips">
+      <li class="chip"><span class="chip-k">Effective</span><strong>2026-12-28</strong></li>
+      <li class="chip"><span class="chip-k">Contact</span><a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a></li>
+    </ul>
+  </header>
+
+  <section class="card" aria-labelledby="en-sum-h">
+    <h2 class="card-title" id="en-sum-h">At a glance</h2>
+    <ul class="key-list">
+      <li><strong>No collection, no sharing</strong><span>There is no account sign-up, login, advertising, or analytics. We do not collect, store, or transmit any personal information, such as your name, email address, phone number, address, contacts, location, or device identifiers.</span></li>
+      <li><strong>Stored only on your device</strong><span>Your game progress (stages, scores, unlocked content, settings) is stored only in the local storage of your device and is never sent to a server.</span></li>
+      <li><strong>Stages 1–2 free · one-time full game</strong><span>Stages 1–2 are free to play. Stages 3–9 (the full game) open permanently with a single one-time in-app product (non-consumable) purchased on Google Play. It is not a subscription and does not renew automatically.</span></li>
+      <li><strong>Erasing progress is separate from your purchase</strong><span>“Erase all progress” deletes only your game progress and settings. Your full-game entitlement stays with your Google account, and you can reopen it with “Restore purchase” in Settings using the same account. Game progress is not restored.</span></li>
+      <li><strong>Payments handled by Google Play</strong><span>The developer does not receive or store card numbers or other payment information. The Game communicates with Google Play services on your device only to buy the full game, restore a purchase, or check your purchase status.</span></li>
+    </ul>
+  </section>
+
+  <nav class="card" aria-label="Table of contents">
+    <h2 class="toc-title">Contents</h2>
+    <ul class="toc-list">
+      <li><a href="#en-1">1. Information We Collect</a></li>
+      <li><a href="#en-2">2. Game Data</a></li>
+      <li><a href="#en-3">3. Deleting Your Data</a></li>
+      <li><a href="#en-4">4. Sharing</a></li>
+      <li><a href="#en-5">5. Network</a></li>
+      <li><a href="#en-6">6. Device Features</a></li>
+      <li><a href="#en-7">7. Children's Privacy</a></li>
+      <li><a href="#en-8">8. Payments &amp; Refunds</a></li>
+      <li><a href="#en-9">9. Changes to This Policy</a></li>
+      <li><a href="#en-10">10. Contact</a></li>
+      <li class="toc-sep" aria-hidden="true"></li>
+      <li><a href="#en-terms">Terms of Use</a></li>
+      <li><a href="#en-fonts">Font License</a></li>
+    </ul>
+  </nav>
+
+  <section class="card" id="en-privacy" aria-labelledby="en-privacy-h">
+    <div class="sec-head">
+      <h2 id="en-privacy-h">Privacy Policy</h2>
+      <span class="sec-tag">Effective 2026-12-28</span>
+    </div>
+    <p class="sec-lead">This Privacy Policy explains how the developer of Paldo Yahaeng · Lord of the Night (the “Game”) handles information. The Game does not collect personal information.</p>
+
+    <ol class="clauses" role="list">
+      <li class="clause" id="en-1">
+        <h3>Information We Collect: None</h3>
+        <p>The Game has no account sign-up, login, advertising, or analytics. We do not collect, store, or transmit any personal information, such as your name, email address, phone number, address, contacts, location, or device identifiers. Information processed by Google Play when you buy the full game is described in section 8 below.</p>
+      </li>
+      <li class="clause" id="en-2">
+        <h3>Game Data</h3>
+        <p>Your game progress (stages, scores, unlocked content, settings) is stored only in the local storage of your device (browser or app). It is never sent to a server, and the developer cannot access it.</p>
+      </li>
+      <li class="clause" id="en-3">
+        <h3>Deleting Your Data</h3>
+        <p>In the Game's Settings, “Erase all progress” deletes the saved game progress and settings on your device. Deleting the app or clearing site data in your browser also deletes it. Deleted data cannot be recovered.</p>
+        <p class="callout">However, “Erase all progress” <strong>does not delete your full-game entitlement</strong>. Your purchase remains with your Google account, and you can reopen it with “Restore purchase” in Settings using the same Google account.</p>
+      </li>
+      <li class="clause" id="en-4">
+        <h3>Sharing: None</h3>
+        <p>We do not share personal information with third parties or entrust its processing to them. We do not use third-party analytics tools, advertising SDKs, or social login. However, Google Play processes the full-game purchase directly, and information Google handles in connection with payments is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. The developer does not receive or store card numbers or other payment information.</p>
+      </li>
+      <li class="clause" id="en-5">
+        <h3>Network</h3>
+        <p>The Game normally runs offline and does not connect to any external server. All graphics and sounds needed to run are included in the Game file. It communicates with Google Play services on your device only when you <strong>buy the full game, restore a purchase, or check your purchase status</strong>. The developer does not operate a server and does not transmit game data or purchase information to the developer.</p>
+      </li>
+      <li class="clause" id="en-6">
+        <h3>Device Features</h3>
+        <p>The Game plays sound, uses vibration (on supported devices), and uses screen shake effects. Vibration and screen shake can be turned off in Settings. These features do not collect any information.</p>
+      </li>
+      <li class="clause" id="en-7">
+        <h3>Children's Privacy</h3>
+        <p>We do not collect personal information from any user, including children. Purchases by minors follow Google's policies, such as Google Play's family and guardian approval features.</p>
+      </li>
+      <li class="clause" id="en-8">
+        <h3>Payments, Refunds, and Restoring Purchases</h3>
+        <ul class="sub" role="list">
+          <li><strong>Free play and the full game</strong> — The Game is free to download, and <strong>Stages 1–2 are free to play</strong>. <strong>Stages 3–9 (the full game)</strong> open permanently with a <strong>single one-time in-app product (non-consumable)</strong> purchased on Google Play. It is not a subscription and does not renew automatically.</li>
+          <li><strong>Price</strong> — The price shown on Google Play applies. It may vary by country, region, and tax, and the amount actually charged is shown on the Google Play purchase screen.</li>
+          <li><strong>Processing</strong> — Google Play processes the payment using the payment method on your Google Play account. The developer does not receive or store card numbers or other payment information. The Game only checks the purchase status from Google Play on your device to unlock the content.</li>
+          <li><strong>Refunds</strong> — Refunds follow Google Play's refund policy and applicable laws of the Republic of Korea (including consumer protection laws). You can request a refund through your Google Play order history or Google Play Help, or contact <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a> for guidance. If Google refunds or cancels a payment, the full-game entitlement for that account is revoked as well.</li>
+          <li><strong>Restoring purchases</strong> — Even if your game progress is lost because you deleted the app or changed devices, install the Game with <strong>the same Google account</strong> and tap “Restore purchase” in Settings to reopen the full game. Game progress is not restored.</li>
+          <li><strong>Price changes</strong> — The developer may change the product price; a new price applies to purchases made after the change. Entitlements already purchased remain valid.</li>
+        </ul>
+      </li>
+      <li class="clause" id="en-9">
+        <h3>Changes to This Policy</h3>
+        <p>If this policy changes, we will post the updated policy and its effective date on this page.</p>
+      </li>
+      <li class="clause" id="en-10">
+        <h3>Contact</h3>
+        <p>For questions about this policy, contact <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a>.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="card" id="en-terms" aria-labelledby="en-terms-h">
+    <div class="sec-head">
+      <h2 id="en-terms-h">Terms of Use</h2>
+      <span class="sec-tag">Key provisions</span>
+    </div>
+    <p class="sec-lead">These are the terms that apply when you use Paldo Yahaeng&nbsp;· Lord of the Night. The privacy and terms notice in the Game's Settings contains a short summary; this page is the official document.</p>
+
+    <ol class="clauses" role="list">
+      <li class="clause" id="en-t1">
+        <h3>Scope</h3>
+        <p>These terms apply to your use of Paldo Yahaeng&nbsp;· Lord of the Night (the “Game”) provided by the developer.</p>
+      </li>
+      <li class="clause" id="en-t2">
+        <h3>Free Play and Paid Content</h3>
+        <p>Anyone may download the Game and play Stages 1–2 free of charge. The full game, Stages 3–9, can be used permanently after a single purchase of the in-app product on Google Play. The product is not a subscription and does not renew automatically.</p>
+      </li>
+      <li class="clause" id="en-t3">
+        <h3>Restrictions</h3>
+        <p>You may not extract and redistribute or sell the images, sounds, or text included in the Game. You may not copy, modify, or redistribute the Game file, or sell or rent it. You may not bypass or tamper with the purchase entitlement to access paid content without authorization.</p>
+      </li>
+      <li class="clause" id="en-t4">
+        <h3>Game Data and Purchase Entitlement</h3>
+        <p>Game data is stored on your device. It may be lost if you change devices, delete the app, or clear browser data. The developer does not guarantee recovery of lost data. Your full-game entitlement belongs to your Google account; you can reopen it with “Restore purchase” using the same Google account.</p>
+      </li>
+      <li class="clause" id="en-t5">
+        <h3>Availability</h3>
+        <p>The Game is provided under the policy of the store or sales page from which you obtained it. The developer will try to fix errors as soon as reasonably possible after learning of them.</p>
+      </li>
+      <li class="clause" id="en-t6">
+        <h3>Intellectual Property</h3>
+        <p>The images, sounds, and text in the Game belong to the developer. Fonts included in the Game are used under the SIL Open Font License 1.1.</p>
+      </li>
+      <li class="clause" id="en-t7">
+        <h3>AI Characters Notice</h3>
+        <p>All singers in the Game are fictional characters made with AI and are not related to any real person. Some images, such as album cuts, were also produced with AI image generation tools.</p>
+      </li>
+      <li class="clause" id="en-t8">
+        <h3>Payments and Refunds</h3>
+        <ul class="sub" role="list">
+          <li>The price of the full game is the price shown on Google Play, and Google Play processes the payment.</li>
+          <li>Refunds follow Google Play's refund policy and applicable laws of the Republic of Korea. You can request a refund through your Google Play order history, Google Play Help, or <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a>.</li>
+          <li>If a payment is refunded or canceled, the full-game entitlement for that account is revoked. Refunds do not automatically delete your game progress.</li>
+        </ul>
+      </li>
+      <li class="clause" id="en-t9">
+        <h3>Abuse and Restrictions on Use</h3>
+        <p>The developer may restrict use or request refunds, within the limits of applicable law and store policies, for breaches of these terms such as bypassing or tampering with payments or repeatedly abusing refunds.</p>
+      </li>
+      <li class="clause" id="en-t10">
+        <h3>Contact</h3>
+        <p>For questions about these terms, contact <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a>.</p>
+      </li>
+      <li class="clause" id="en-t11">
+        <h3>Governing Law</h3>
+        <p>These terms are governed by the laws of the Republic of Korea.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="card" id="en-fonts" aria-labelledby="en-fonts-h">
+    <div class="sec-head">
+      <h2 id="en-fonts-h">Font License</h2>
+      <span class="sec-tag">Open source notice</span>
+    </div>
+    <p class="sec-lead">The Game includes the fonts <strong>Do Hyeon</strong> and <strong>East Sea Dokdo</strong>, used under the SIL Open Font License 1.1. (Copyright 2018 The Do Hyeon Project Authors, YoonDesign Inc.) The full license text is available in the Game's Settings → Fonts.</p>
+    <p class="note">Effective 2026-12-28 · Contact <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a></p>
+    <a class="backtop" href="#main">↑ Back to top</a>
+  </section>
+
+</article>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>
+      <span class="only-ko">© 2026 팔도야행 개발자 · <strong>팔도야행 · 밤의 주인</strong> 개인정보처리방침 및 이용약관</span>
+      <span class="only-en" lang="en">© 2026 Paldo Yahaeng developer · <strong>Paldo Yahaeng · Lord of the Night</strong> Privacy Policy &amp; Terms of Use</span>
+    </p>
+    <p>
+      <span class="only-ko">이 페이지는 외부 스크립트, 웹 폰트, 분석 도구를 불러오지 않습니다. · 문의 <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a></span>
+      <span class="only-en" lang="en">This page loads no external scripts, web fonts, or analytics. · Contact <a href="mailto:playhelp.studio@gmail.com">playhelp.studio@gmail.com</a></span>
+    </p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var body = document.body;
+  var btnKo = document.getElementById('btn-ko');
+  var btnEn = document.getElementById('btn-en');
+  var titleKo = '팔도야행 · 밤의 주인 — 개인정보처리방침 및 이용약관';
+  var titleEn = 'Paldo Yahaeng · Lord of the Night — Privacy Policy & Terms of Use';
+
+  function apply(lang) {
+    var isEn = lang === 'en';
+    body.classList.toggle('lang-en', isEn);
+    document.documentElement.lang = isEn ? 'en' : 'ko';
+    document.title = isEn ? titleEn : titleKo;
+    btnKo.setAttribute('aria-pressed', isEn ? 'false' : 'true');
+    btnEn.setAttribute('aria-pressed', isEn ? 'true' : 'false');
+    btnKo.classList.toggle('is-active', !isEn);
+    btnEn.classList.toggle('is-active', isEn);
+  }
+
+  btnKo.addEventListener('click', function () { apply('ko'); });
+  btnEn.addEventListener('click', function () { apply('en'); });
+
+  var search = window.location.search;
+  var hash = window.location.hash;
+  if (search.indexOf('lang=en') !== -1 || hash.indexOf('#en') === 0) {
+    apply('en');
+    if (hash.indexOf('#en-') === 0) {
+      var target = document.getElementById(hash.slice(1));
+      if (target) {
+        window.requestAnimationFrame(function () { target.scrollIntoView(); });
+      }
+    }
+  }
+})();
+</script>
+</body>
+</html>
